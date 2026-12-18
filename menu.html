@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Home | Foodies</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main>
+<header>
+<nav>
+<a href="menu.html">Menu</a>
+<a href="information.html">Information</a>
+<a href="#contact-form">Contact</a>
+</nav>
+</header>
+<section class="welcome" style="background-color:antiquewhite">
+<h1 style="color:saddlebrown;font-family:'Times New Roman',Times,serif;font-weight:100;"><b>Welcome to the Foodies!</b></h1>
+<p><strong>Order food you love, with delicious treats...</strong></p>
+</section>
+
+<section class="images">
+<h2>Our Delicious Food</h2>
+<div class="image-gallery">
+<div class="food-card">
+<img src="images/food.jfif" alt="food">
+<h3>Cheeseburger</h3>
+</div>
+<div class="food-card">
+<img src="images/cheeseburger.jfif" alt="Cheeseburger">
+</div>
+<div class="food-card">
+<img src="images/pizza.jfif" alt="Pizza">
+<h3>Pizza</h3>
+</div>
+<div class="food-card">
+<img src="images/french fries.jfif" alt="French Fries">
+<h3>French Fries</h3>
+</div>
+<div class="food-card">
+<img src="images/chicken.jfif" alt="Fried Chicken">
+<h3>Fried Chicken</h3>
+</div>
+<div class="food-card">
+<img src="images/sandwich.jfif" alt="Club Sandwich">
+<h3>Club Sandwich</h3>
+</div>
+</div>
+</section>
+<section class="order-now" style="background-color:rgb(89, 46, 16);">
+<p style="color:antiquewhite;font-family:'Times New Roman',Times,serif;font-weight:100;font-size:medium;"><strong>Discover delicious meals, explore our menu, learn about our restaurant, and enjoy a wonderful dining experience. Your favorite food is just a click away!</strong></p>
+<button id="myBtn" type="button" onclick="sayHello()">Explore</button>
+</section>
+<section class="images" style="background-color:antiquewhite;">
+<h3 style="color:saddlebrown;">See More Details</h3>
+</section>
+<section id="contact-form">
+<div class="contact-form">
+<h2>Place Your Order</h2>
+<form id="contactForm" novalidate>
+<label for="name">Your Name</label>
+<input type="text" id="name" name="name" placeholder="Your name" required>
+<label for="email">Email</label>
+<input type="email" id="email" name="email" placeholder="Your email address" required>
+<label for="phone">Phone Number</label>
+<input type="tel" id="phone" name="phone" placeholder="03XXXXXXXXX" required>
+<label for="food">Choose Your Food</label>
+<select id="food" name="food" required>
+<option value="">Select an item</option>
+<option value="Cheeseburger">Cheeseburger</option>
+<option value="Double Cheeseburger">Double Cheeseburger</option>
+<option value="Crispy Chicken Sandwich">Crispy Chicken Sandwich</option>
+<option value="Club Sandwich">Club Sandwich</option>
+<option value="Fried Chicken">Fried Chicken</option>
+<option value="Buffalo Wings">Buffalo Wings</option>
+<option value="Chicken Wings">Chicken Wings</option>
+<option value="Chicken Nuggets">Chicken Nuggets</option>
+</select>
+<label for="quantity">Quantity</label>
+<input type="number" id="quantity" name="quantity" placeholder="Enter quantity" min="1" required>
+<label for="message">Tell Your Instructions</label>
+<textarea id="message" name="message" rows="5" placeholder="Any special instructions..." minlength="10"></textarea>
+<button id="submit" type="submit">Submit Query</button>
+</form>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="container footer-inner">
+<a class="brand brand-footer" href="#">Foodies<span>.</span></a>
+<p style="color:white;">Eat healthy and delicious.</p>
+<p class="copyright">© 2026 Foodies. All Rights Reserved.</p>
+</div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

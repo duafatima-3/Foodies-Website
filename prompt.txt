@@ -1,0 +1,14 @@
+PROMPT 1: BUSINESS BRAND IDENTITY
+Act as a professional branding expert. Create a friendly and attractive brand identity for Foodies, a restaurant offering delicious burgers, sandwiches, fried chicken, and other fast food items.
+
+PROMPT 2: WEBSITE CONTENT
+Act as a professional website content writer. Create attractive headings and descriptions for the Foodies homepage, welcoming customers and encouraging them to explore the menu.
+
+PROMPT 3: PRODUCT DESCRIPTIONS
+Write short and appealing descriptions for Cheeseburgers, Pizza, French Fries, Fried Chicken, and Club Sandwiches.
+
+PROMPT 4: CONTACT INFORMATION
+Create professional contact section content for Foodies, including an order form where customers can enter their name, email, phone number, food choice, quantity, and special instructions.
+
+PROMPT 5: WEBSITE DESIGN
+Act as a professional web designer. Suggest a responsive restaurant website design using HTML, CSS, and JavaScript with a warm brown, cream, and black color theme.
